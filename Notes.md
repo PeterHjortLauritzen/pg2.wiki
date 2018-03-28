@@ -2,4 +2,4 @@
 
 ne30pg3.QPC6.1year plot of PRECT:
 
-![ne30pg3.QPC6](https://github.com/PeterHjortLauritzen/pg2/blob/master/plots/PRECT.ne30pg3.QPC6.1year.cam-trunk-180328.pdf)
+[https://github.com/PeterHjortLauritzen/pg2/blob/master/plots/PRECT.ne30pg3.QPC6.1year.cam-trunk-180328.pdf](ne30pg3.QPC6.trunk)
